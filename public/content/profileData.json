@@ -1,0 +1,670 @@
+{
+  "general": {
+    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "username": "tej",
+    "displayName": "Tej Pratap Singh",
+    "profession": "Software Engineer",
+    "location": "Pune, India",
+    "pronouns": null,
+    "byline": "Software Engineer in Pune, India",
+    "website": "me.tejpratapsingh.com",
+    "websiteURL": "http://me.tejpratapsingh.com",
+    "about": "I bring ideas to life.\n\nTo build something so popular that someday, I can say \"hey, I made that\".",
+    "status": {
+      "text": null,
+      "emoji": null,
+      "timestamp": null
+    },
+    "sectionOrder": [
+      "Work Experience",
+      "Projects",
+      "Side Projects",
+      "Exhibitions",
+      "Speaking",
+      "Writing",
+      "Awards",
+      "Features",
+      "Volunteering",
+      "Education",
+      "Certifications",
+      "Contact",
+      "Teams"
+    ]
+  },
+  "projects": [
+    {
+      "id": "Zr5PVM79LgFu3Qlx2dmG",
+      "year": "2022",
+      "heading": "TATA Motors IVI— Android Automotive at Harman International",
+      "url": "https://www.autocarindia.com/auto-blogs/opinion-jimny-%E2%80%93-the-return-of-the-gypsy-king-427011",
+      "collaborators": [],
+      "description": "Next Gen Infotainment system for upcoming TATA Motors vehicles. Based on Android Automotive and Harman Audio.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1200,
+          "height": 795,
+          "url": "/content/media/TATA-Motors-IVI-Android-Automotive-at-Harman-International-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 726,
+          "height": 482,
+          "url": "/content/media/TATA-Motors-IVI-Android-Automotive-at-Harman-International-2.jpg"
+        },
+        {
+          "type": "image",
+          "width": 726,
+          "height": 482,
+          "url": "/content/media/TATA-Motors-IVI-Android-Automotive-at-Harman-International-3.jpg"
+        }
+      ],
+      "type": "project",
+      "title": "TATA Motors IVI— Android Automotive",
+      "company": "Harman International"
+    },
+    {
+      "id": "0u7GNG4FCaNt5UNUSvsw",
+      "year": "2020",
+      "heading": "MyOPD Web at Catalyze Systems Pvt. Ltd.",
+      "url": "https://appointments.myopd.in",
+      "collaborators": [],
+      "description": "A web app designed for doctors who work in a poly clinic.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/MyOPD-Web-at-Catalyze-Systems-Pvt-Ltd.png"
+        }
+      ],
+      "type": "project",
+      "title": "MyOPD Web",
+      "company": "Catalyze Systems Pvt. Ltd."
+    },
+    {
+      "id": "zoro6fbuWJaay1zocSFf",
+      "year": "2017",
+      "heading": "MyOPD Zip at Catalyze Systems Pvt. Ltd.",
+      "url": "https://play.google.com/store/apps/details?id=in.myopd.android",
+      "collaborators": [],
+      "description": "Power of MyOPD desktop suite compressed for mobile.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/MyOPD-Zip-at-Catalyze-Systems-Pvt-Ltd.png"
+        }
+      ],
+      "type": "project",
+      "title": "MyOPD Zip",
+      "company": "Catalyze Systems Pvt. Ltd."
+    },
+    {
+      "id": "ANNj9CPUwBMTy08STAfG",
+      "year": "2016",
+      "heading": "MyOPD Desktop Companion at Catalyze Systems Pvt. Ltd.",
+      "url": "https://play.google.com/store/apps/details?id=in.myopd.myopdallinone",
+      "collaborators": [],
+      "description": "MyOPD desktop companion to let doctors see a summarized view of patients history.",
+      "attachments": [],
+      "type": "project",
+      "title": "MyOPD Desktop Companion",
+      "company": "Catalyze Systems Pvt. Ltd."
+    }
+  ],
+  "sideProjects": [
+    {
+      "id": "o5aqu9V70r6hLqxpU6qo",
+      "year": "2022",
+      "heading": "Android View Animator",
+      "url": "https://github.com/tejpratap46/AndroidViewAnimator",
+      "collaborators": [],
+      "description": "Easily animate any view with complete control on each view. Written in kotlin.",
+      "attachments": [],
+      "type": "sideProject",
+      "title": "Android View Animator",
+      "company": null
+    },
+    {
+      "id": "DXbxIzO7JQ31D9d2QXYc",
+      "year": "2020",
+      "heading": "Recycler Calendar Android",
+      "url": "https://github.com/tejpratap46/RecyclerCalendarAndroid",
+      "collaborators": [],
+      "description": "A DIY  library to generate your own custom Calendar View using RecyclerView.",
+      "attachments": [],
+      "type": "sideProject",
+      "title": "Recycler Calendar Android",
+      "company": null
+    },
+    {
+      "id": "dudWeqwjXexIqBx5OdI8",
+      "year": "2019",
+      "heading": "PDF Creator Android",
+      "url": "https://github.com/tejpratap46/PDFCreatorAndroid",
+      "collaborators": [],
+      "description": "A robust library to create PDF in Android using basic android views.",
+      "attachments": [],
+      "type": "sideProject",
+      "title": "PDF Creator Android",
+      "company": null
+    }
+  ],
+  "exhibitions": [],
+  "talks": [],
+  "writing": [
+    {
+      "id": "lbK5vFNAmHE6G4VuKEGr",
+      "year": "2020",
+      "heading": "Blog",
+      "url": "https://blog.tejpratapsingh.com",
+      "collaborators": [],
+      "description": "Thoughts and learnings",
+      "attachments": [],
+      "type": "writing",
+      "title": "Blog",
+      "publisher": null
+    }
+  ],
+  "awards": [
+    {
+      "id": "j6ixUOhfZV66z41tUz6o",
+      "year": "2023",
+      "heading": "Customer Appreaciation Award from Harman",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 3784,
+          "height": 2650,
+          "url": "/content/media/Customer-Appreaciation-Award-from-Harman.png"
+        }
+      ],
+      "type": "award",
+      "title": "Customer Appreaciation Award",
+      "presenter": "Harman"
+    }
+  ],
+  "features": [
+    {
+      "id": "oRZQZRg56FuEKIBnsmd7",
+      "year": "2023",
+      "heading": "Software Testing Weekly - Issue 142 on Software Testing Weekly",
+      "url": "https://softwaretestingweekly.com/issues/142",
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "feature",
+      "title": "Software Testing Weekly - Issue 142",
+      "publisher": "Software Testing Weekly"
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "xj7DyNWlRAthESRiJGp0",
+      "year": "2023 — Now",
+      "heading": "Assistant Manager at Renault Nissan Technology and Business Center India",
+      "url": "https://rntbci.in/",
+      "collaborators": [],
+      "description": "Working to deliver next-gen ADAS system on Renault Group of vehicles.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1158,
+          "height": 546,
+          "url": "/content/media/Assistant-Manager-at-Renault-Nissan-Technology-and-Business-Center-India-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1069,
+          "height": 597,
+          "url": "/content/media/Assistant-Manager-at-Renault-Nissan-Technology-and-Business-Center-India-2.png"
+        },
+        {
+          "type": "image",
+          "width": 1050,
+          "height": 540,
+          "url": "/content/media/Assistant-Manager-at-Renault-Nissan-Technology-and-Business-Center-India-3.png"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Assistant Manager",
+      "company": "Renault Nissan Technology and Business Center India",
+      "location": "Bangalore, Karnataka"
+    },
+    {
+      "id": "frDsbJSSVltNCtlnKXjM",
+      "year": "2022 — 2023",
+      "heading": "Specielist at TATA Elxsi Ltd.",
+      "url": "http://tataelxsi.com",
+      "collaborators": [],
+      "description": "* Worked on the Transportation domain, building Android Apps for Android Automotive Infotainment System.\n* Worked on AOSP Builds, System level API’s, HALs, AIDLs, RRO and many more for Android Android Automotive.\n* TATA Motors Modules: Launcher, Popup Framework, EV App, Smart maintenance, Theme Manager etc.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1200,
+          "height": 795,
+          "url": "/content/media/Specielist-at-TATA-Elxsi-Ltd-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 726,
+          "height": 482,
+          "url": "/content/media/Specielist-at-TATA-Elxsi-Ltd-2.jpg"
+        },
+        {
+          "type": "image",
+          "width": 726,
+          "height": 482,
+          "url": "/content/media/Specielist-at-TATA-Elxsi-Ltd-3.jpg"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Specielist",
+      "company": "TATA Elxsi Ltd.",
+      "location": "Pune, India"
+    },
+    {
+      "id": "Rm30PhRuXJmsITHGXd5p",
+      "year": "2015 — 2022",
+      "heading": "Member Of Tech Staff at Catalyze Systems Pvt. Ltd.",
+      "url": "http://myopd.in",
+      "collaborators": [],
+      "description": "- Worked in the Medical domain with doctors and patients.\n- Responsible for the complete development and release cycle of MyOPD Zip App, including  both Android and iOS clients\nImplemented Zip’s Offline-First multi-device data sync.\n- Worked on Zip’s Online Payment System, which enables doctors to easily accept payments from patients.\n- Implemented appointment scheduling, client-native PDF generation for  Android and iOS and a plugin system to communicate with other installed apps on the same device (Android).\n- Worked with In-app purchases and subscription for Zip on both Android and iOS.\n- Worked with an Investment-Advisory firm, a web application with a section to manage their Advices, customers and allow customers to purchase and manage their subscriptions.\n- Worked on iOS client of Ponto, consuming web API’s to create subscription based ecommerce ecosystem.\n- Worked on the iOS client of XpenseTag, an Offline-First  budget management app.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Member-Of-Tech-Staff-at-Catalyze-Systems-Pvt-Ltd-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Member-Of-Tech-Staff-at-Catalyze-Systems-Pvt-Ltd-2.png"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Member Of Tech Staff",
+      "company": "Catalyze Systems Pvt. Ltd.",
+      "location": "Pune, India"
+    }
+  ],
+  "volunteering": [],
+  "education": [],
+  "certifications": [
+    {
+      "id": "fXwHZKGTNLCluXgoEzMo",
+      "year": "2022",
+      "heading": "Effective Android Testing for Mobile Developers from LinkedIn",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1057,
+          "height": 816,
+          "url": "/content/media/Effective-Android-Testing-for-Mobile-Developers-from-LinkedIn.png"
+        }
+      ],
+      "type": "certification",
+      "name": "Effective Android Testing for Mobile Developers",
+      "organization": "LinkedIn"
+    }
+  ],
+  "contact": [
+    {
+      "id": "vz7CLyehVQ1I1FOuAMX7",
+      "platform": "GitHub",
+      "handle": "tejpratap46",
+      "url": "https://github.com/tejpratap46"
+    },
+    {
+      "id": "0D37bKEnXE2QMhFMYmnz",
+      "platform": "Website",
+      "handle": "me.tejpratapsingh.com",
+      "url": "http://me.tejpratapsingh.com"
+    },
+    {
+      "id": "fSkWUAuHyFSQ1euk6a9w",
+      "platform": "Email",
+      "handle": "email@tejpratapsingh.com",
+      "url": "mailto:email@tejpratapsingh.com"
+    }
+  ],
+  "allCollections": [
+    {
+      "name": "Work Experience",
+      "items": [
+        {
+          "id": "xj7DyNWlRAthESRiJGp0",
+          "year": "2023 — Now",
+          "heading": "Assistant Manager at Renault Nissan Technology and Business Center India",
+          "url": "https://rntbci.in/",
+          "collaborators": [],
+          "description": "Working to deliver next-gen ADAS system on Renault Group of vehicles.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1158,
+              "height": 546,
+              "url": "/content/media/Assistant-Manager-at-Renault-Nissan-Technology-and-Business-Center-India-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1069,
+              "height": 597,
+              "url": "/content/media/Assistant-Manager-at-Renault-Nissan-Technology-and-Business-Center-India-2.png"
+            },
+            {
+              "type": "image",
+              "width": 1050,
+              "height": 540,
+              "url": "/content/media/Assistant-Manager-at-Renault-Nissan-Technology-and-Business-Center-India-3.png"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Assistant Manager",
+          "company": "Renault Nissan Technology and Business Center India",
+          "location": "Bangalore, Karnataka"
+        },
+        {
+          "id": "frDsbJSSVltNCtlnKXjM",
+          "year": "2022 — 2023",
+          "heading": "Specielist at TATA Elxsi Ltd.",
+          "url": "http://tataelxsi.com",
+          "collaborators": [],
+          "description": "* Worked on the Transportation domain, building Android Apps for Android Automotive Infotainment System.\n* Worked on AOSP Builds, System level API’s, HALs, AIDLs, RRO and many more for Android Android Automotive.\n* TATA Motors Modules: Launcher, Popup Framework, EV App, Smart maintenance, Theme Manager etc.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1200,
+              "height": 795,
+              "url": "/content/media/Specielist-at-TATA-Elxsi-Ltd-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 726,
+              "height": 482,
+              "url": "/content/media/Specielist-at-TATA-Elxsi-Ltd-2.jpg"
+            },
+            {
+              "type": "image",
+              "width": 726,
+              "height": 482,
+              "url": "/content/media/Specielist-at-TATA-Elxsi-Ltd-3.jpg"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Specielist",
+          "company": "TATA Elxsi Ltd.",
+          "location": "Pune, India"
+        },
+        {
+          "id": "Rm30PhRuXJmsITHGXd5p",
+          "year": "2015 — 2022",
+          "heading": "Member Of Tech Staff at Catalyze Systems Pvt. Ltd.",
+          "url": "http://myopd.in",
+          "collaborators": [],
+          "description": "- Worked in the Medical domain with doctors and patients.\n- Responsible for the complete development and release cycle of MyOPD Zip App, including  both Android and iOS clients\nImplemented Zip’s Offline-First multi-device data sync.\n- Worked on Zip’s Online Payment System, which enables doctors to easily accept payments from patients.\n- Implemented appointment scheduling, client-native PDF generation for  Android and iOS and a plugin system to communicate with other installed apps on the same device (Android).\n- Worked with In-app purchases and subscription for Zip on both Android and iOS.\n- Worked with an Investment-Advisory firm, a web application with a section to manage their Advices, customers and allow customers to purchase and manage their subscriptions.\n- Worked on iOS client of Ponto, consuming web API’s to create subscription based ecommerce ecosystem.\n- Worked on the iOS client of XpenseTag, an Offline-First  budget management app.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Member-Of-Tech-Staff-at-Catalyze-Systems-Pvt-Ltd-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Member-Of-Tech-Staff-at-Catalyze-Systems-Pvt-Ltd-2.png"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Member Of Tech Staff",
+          "company": "Catalyze Systems Pvt. Ltd.",
+          "location": "Pune, India"
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "items": [
+        {
+          "id": "Zr5PVM79LgFu3Qlx2dmG",
+          "year": "2022",
+          "heading": "TATA Motors IVI— Android Automotive at Harman International",
+          "url": "https://www.autocarindia.com/auto-blogs/opinion-jimny-%E2%80%93-the-return-of-the-gypsy-king-427011",
+          "collaborators": [],
+          "description": "Next Gen Infotainment system for upcoming TATA Motors vehicles. Based on Android Automotive and Harman Audio.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1200,
+              "height": 795,
+              "url": "/content/media/TATA-Motors-IVI-Android-Automotive-at-Harman-International-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 726,
+              "height": 482,
+              "url": "/content/media/TATA-Motors-IVI-Android-Automotive-at-Harman-International-2.jpg"
+            },
+            {
+              "type": "image",
+              "width": 726,
+              "height": 482,
+              "url": "/content/media/TATA-Motors-IVI-Android-Automotive-at-Harman-International-3.jpg"
+            }
+          ],
+          "type": "project",
+          "title": "TATA Motors IVI— Android Automotive",
+          "company": "Harman International"
+        },
+        {
+          "id": "0u7GNG4FCaNt5UNUSvsw",
+          "year": "2020",
+          "heading": "MyOPD Web at Catalyze Systems Pvt. Ltd.",
+          "url": "https://appointments.myopd.in",
+          "collaborators": [],
+          "description": "A web app designed for doctors who work in a poly clinic.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/MyOPD-Web-at-Catalyze-Systems-Pvt-Ltd.png"
+            }
+          ],
+          "type": "project",
+          "title": "MyOPD Web",
+          "company": "Catalyze Systems Pvt. Ltd."
+        },
+        {
+          "id": "zoro6fbuWJaay1zocSFf",
+          "year": "2017",
+          "heading": "MyOPD Zip at Catalyze Systems Pvt. Ltd.",
+          "url": "https://play.google.com/store/apps/details?id=in.myopd.android",
+          "collaborators": [],
+          "description": "Power of MyOPD desktop suite compressed for mobile.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/MyOPD-Zip-at-Catalyze-Systems-Pvt-Ltd.png"
+            }
+          ],
+          "type": "project",
+          "title": "MyOPD Zip",
+          "company": "Catalyze Systems Pvt. Ltd."
+        },
+        {
+          "id": "ANNj9CPUwBMTy08STAfG",
+          "year": "2016",
+          "heading": "MyOPD Desktop Companion at Catalyze Systems Pvt. Ltd.",
+          "url": "https://play.google.com/store/apps/details?id=in.myopd.myopdallinone",
+          "collaborators": [],
+          "description": "MyOPD desktop companion to let doctors see a summarized view of patients history.",
+          "attachments": [],
+          "type": "project",
+          "title": "MyOPD Desktop Companion",
+          "company": "Catalyze Systems Pvt. Ltd."
+        }
+      ]
+    },
+    {
+      "name": "Side Projects",
+      "items": [
+        {
+          "id": "o5aqu9V70r6hLqxpU6qo",
+          "year": "2022",
+          "heading": "Android View Animator",
+          "url": "https://github.com/tejpratap46/AndroidViewAnimator",
+          "collaborators": [],
+          "description": "Easily animate any view with complete control on each view. Written in kotlin.",
+          "attachments": [],
+          "type": "sideProject",
+          "title": "Android View Animator",
+          "company": null
+        },
+        {
+          "id": "DXbxIzO7JQ31D9d2QXYc",
+          "year": "2020",
+          "heading": "Recycler Calendar Android",
+          "url": "https://github.com/tejpratap46/RecyclerCalendarAndroid",
+          "collaborators": [],
+          "description": "A DIY  library to generate your own custom Calendar View using RecyclerView.",
+          "attachments": [],
+          "type": "sideProject",
+          "title": "Recycler Calendar Android",
+          "company": null
+        },
+        {
+          "id": "dudWeqwjXexIqBx5OdI8",
+          "year": "2019",
+          "heading": "PDF Creator Android",
+          "url": "https://github.com/tejpratap46/PDFCreatorAndroid",
+          "collaborators": [],
+          "description": "A robust library to create PDF in Android using basic android views.",
+          "attachments": [],
+          "type": "sideProject",
+          "title": "PDF Creator Android",
+          "company": null
+        }
+      ]
+    },
+    {
+      "name": "Writing",
+      "items": [
+        {
+          "id": "lbK5vFNAmHE6G4VuKEGr",
+          "year": "2020",
+          "heading": "Blog",
+          "url": "https://blog.tejpratapsingh.com",
+          "collaborators": [],
+          "description": "Thoughts and learnings",
+          "attachments": [],
+          "type": "writing",
+          "title": "Blog",
+          "publisher": null
+        }
+      ]
+    },
+    {
+      "name": "Awards",
+      "items": [
+        {
+          "id": "j6ixUOhfZV66z41tUz6o",
+          "year": "2023",
+          "heading": "Customer Appreaciation Award from Harman",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 3784,
+              "height": 2650,
+              "url": "/content/media/Customer-Appreaciation-Award-from-Harman.png"
+            }
+          ],
+          "type": "award",
+          "title": "Customer Appreaciation Award",
+          "presenter": "Harman"
+        }
+      ]
+    },
+    {
+      "name": "Features",
+      "items": [
+        {
+          "id": "oRZQZRg56FuEKIBnsmd7",
+          "year": "2023",
+          "heading": "Software Testing Weekly - Issue 142 on Software Testing Weekly",
+          "url": "https://softwaretestingweekly.com/issues/142",
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "feature",
+          "title": "Software Testing Weekly - Issue 142",
+          "publisher": "Software Testing Weekly"
+        }
+      ]
+    },
+    {
+      "name": "Certifications",
+      "items": [
+        {
+          "id": "fXwHZKGTNLCluXgoEzMo",
+          "year": "2022",
+          "heading": "Effective Android Testing for Mobile Developers from LinkedIn",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1057,
+              "height": 816,
+              "url": "/content/media/Effective-Android-Testing-for-Mobile-Developers-from-LinkedIn.png"
+            }
+          ],
+          "type": "certification",
+          "name": "Effective Android Testing for Mobile Developers",
+          "organization": "LinkedIn"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "items": [
+        {
+          "id": "vz7CLyehVQ1I1FOuAMX7",
+          "platform": "GitHub",
+          "handle": "tejpratap46",
+          "url": "https://github.com/tejpratap46"
+        },
+        {
+          "id": "0D37bKEnXE2QMhFMYmnz",
+          "platform": "Website",
+          "handle": "me.tejpratapsingh.com",
+          "url": "http://me.tejpratapsingh.com"
+        },
+        {
+          "id": "fSkWUAuHyFSQ1euk6a9w",
+          "platform": "Email",
+          "handle": "email@tejpratapsingh.com",
+          "url": "mailto:email@tejpratapsingh.com"
+        }
+      ]
+    }
+  ]
+}
