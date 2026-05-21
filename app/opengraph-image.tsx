@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 import profileData from '../public/content/profileData.json';
 
-export const runtime = 'edge'
+export const runtime = 'nodejs'
 
 export const alt = profileData.general.byline;
 export const size = {
